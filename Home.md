@@ -25,7 +25,7 @@ Este proyecto fue desarrollado por un equipo de estudiantes apasionados por la t
 
 ## David Rodriguez
 
-<img src="https://github.com/PUJ-ICM-4013/FitMatch/blob/main/multimedia/david.jpg" alt="David Rodriguez" width="200" align="left" style="margin-right: 20px; margin-bottom: 10px;"/>
+<img src="https://github.com/user-attachments/assets/a4d13887-617d-4ad4-ba78-3f22674e9aec" alt="David Rodriguez" width="200" align="left" style="margin-right: 20px; margin-bottom: 10px;"/>
 
 **Edad:** 19 años
 
@@ -39,7 +39,7 @@ Este proyecto fue desarrollado por un equipo de estudiantes apasionados por la t
 
 ## Santiago Chitiva
 
-<img src="https://github.com/PUJ-ICM-4013/FitMatch/blob/main/multimedia/chiti.jpg" alt="Santiago Chitiva" width="200" align="left" style="margin-right: 20px; margin-bottom: 10px;"/>
+<img src="https://github.com/user-attachments/assets/6314cc50-0d34-4946-aafd-d16085077fd5" alt="Santiago Chitiva" width="200" align="left" style="margin-right: 20px; margin-bottom: 10px;"/>
 
 **Carrera:** Estudiante de ingeniería de sistemas
 
@@ -53,7 +53,7 @@ Este proyecto fue desarrollado por un equipo de estudiantes apasionados por la t
 
 ## André Landinez
 
-<img src="https://github.com/PUJ-ICM-4013/FitMatch/blob/main/multimedia/andre.jpg" alt="André Landinez" width="200" align="left" style="margin-right: 20px; margin-bottom: 10px;"/>
+<img src="https://github.com/user-attachments/assets/451411fb-9a63-40fb-80c1-c6608546b930" alt="André Landinez" width="200" align="left" style="margin-right: 20px; margin-bottom: 10px;"/>
 
 **Edad:** 20 años
 
@@ -69,7 +69,7 @@ Este proyecto fue desarrollado por un equipo de estudiantes apasionados por la t
 
 ## Juan David Ordóñez
 
-<img src="https://github.com/PUJ-ICM-4013/FitMatch/blob/main/multimedia/juanda.jpg" alt="Juan David Ordóñez" width="200" align="left" style="margin-right: 20px; margin-bottom: 10px;"/>
+<img src="https://github.com/user-attachments/assets/2d63d89e-72dc-42e2-a570-352bed8b3169" alt="Juan David Ordóñez" width="200" align="left" style="margin-right: 20px; margin-bottom: 10px;"/>
 
 **Edad:** 19 años
 
@@ -85,7 +85,7 @@ Este proyecto fue desarrollado por un equipo de estudiantes apasionados por la t
 
 ## Valeria Catalina Caycedo Ramírez
 
-<img src="https://github.com/PUJ-ICM-4013/FitMatch/blob/main/multimedia/valka.jpg" alt="Valeria Catalina Caycedo Ramírez" width="200" align="left" style="margin-right: 20px; margin-bottom: 10px;"/>
+<img src="https://github.com/user-attachments/assets/44fb9b2c-aa21-4142-8e81-610bc433dae0" alt="Valeria Catalina Caycedo Ramírez" width="200" align="left" style="margin-right: 20px; margin-bottom: 10px;"/>
 
 **Edad:** 19 años
 
