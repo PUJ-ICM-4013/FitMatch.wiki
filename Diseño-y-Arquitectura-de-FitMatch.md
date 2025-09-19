@@ -62,8 +62,8 @@ Aquí se muestra cómo se conectan las entidades de cada capa.
 <img src="https://github.com/user-attachments/assets/c2575774-c411-4267-b42c-c28aeb3c6874" alt="Diagrama de Clases - Perfil de Tienda" width="700"/>
 
 ### Colores de las entidades
-- 🟩 **Verde**: UI Layer (pantallas, ViewModels).  
-- 🟪 **Morado**: Domain Layer (casos de uso, modelos de negocio).  
+- 🟦 **Azul**: UI Layer (pantallas, ViewModels).  
+- 🟪 **Rosa**: Domain Layer (casos de uso, modelos de negocio).  
 - 🟧 **Naranja**: Data Layer (repositorios, mapeadores).  
 
 ### Flujo dentro del perfil de tienda
