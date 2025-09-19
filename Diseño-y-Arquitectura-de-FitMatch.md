@@ -10,7 +10,7 @@ En esta sección vamos a explicar **cómo está organizada su arquitectura**, pa
 El **diagrama de casos de uso** nos muestra qué puede hacer cada tipo de usuario dentro de FitMatch:  
 Comprador, Repartidor, Vendedor y el rol general de Usuario, que agrupa las funciones comunes.
 
-<img src="https://github.com/PUJ-ICM-4013/FitMatch/blob/main/multimedia/CasosDeUso.png" alt="Casos de Uso" width="700"/>
+<img src="https://github.com/user-attachments/assets/aa9b4147-79ad-467b-98ac-7b5ac7e83bcc" alt="Casos de Uso" width="700"/>
 
 **Ideas principales:**
 - **Usuario**: registro, inicio de sesión, perfil, mensajería y notificaciones.  
@@ -27,7 +27,7 @@ En resumen, este diagrama nos ayuda a ver **todo el alcance funcional de la app*
 FitMatch sigue el patrón **MVVM (Model-View-ViewModel)** junto con **Repository Pattern**.  
 Esto permite separar responsabilidades y mantener el código limpio y escalable.
 
-<img src="https://github.com/PUJ-ICM-4013/FitMatch/blob/main/multimedia/Screenshot%20from%202025-09-10%2015-16-42.png" alt="Capas de arquitectura" width="700"/>
+<img src="https://github.com/user-attachments/assets/ba0d887b-cf67-45d4-94e2-12fa5f3f7e32" alt="Capas de arquitectura" width="700"/>
 
 ### Las capas principales
 - **UI Layer**: Composables, navegación, diseño y ViewModels que manejan el estado.  
@@ -41,7 +41,7 @@ Esto permite separar responsabilidades y mantener el código limpio y escalable.
 
 El recorrido típico de un dato es el siguiente:
 
-<img src="https://github.com/PUJ-ICM-4013/FitMatch/blob/main/multimedia/Screenshot%20from%202025-09-08%2014-18-28.png" alt="Flujo entre capas" width="600"/>
+<img src="https://github.com/user-attachments/assets/6f25b4fb-e93a-4a7e-ba67-9352ae9a01f8" alt="Flujo entre capas" width="600"/>
 
 1. El usuario toca la UI → el **ViewModel** se entera.  
 2. El **ViewModel** ejecuta un **caso de uso** en el Domain Layer.  
@@ -59,7 +59,7 @@ Así logramos una arquitectura clara, modular y fácil de probar.
 Finalmente, tenemos el **diagrama de clases** relacionado a la pantalla de perfil de tienda.  
 Aquí se muestra cómo se conectan las entidades de cada capa.
 
-<img src="https://github.com/PUJ-ICM-4013/FitMatch/blob/main/multimedia/DiagramaClasesFitMatch.drawio.svg" alt="Diagrama de Clases - Perfil de Tienda" width="700"/>
+<img src="https://github.com/user-attachments/assets/c2575774-c411-4267-b42c-c28aeb3c6874" alt="Diagrama de Clases - Perfil de Tienda" width="700"/>
 
 ### Colores de las entidades
 - 🟩 **Verde**: UI Layer (pantallas, ViewModels).  
