@@ -51,4 +51,4 @@ FitMatch es una aplicación que reinventa la forma de comprar, vender y descubri
 - Conexión local en tiempo real para transacciones inmediatas.
 - Experiencia omnicanal entre móvil y wearables con continuidad fluida.
 
-ModaSwipe convierte el descubrimiento de moda en una experiencia dinámica, contextual y social, abriendo un nuevo estándar para comprar y vender ropa.
+FitMatch convierte el descubrimiento de moda en una experiencia dinámica, contextual y social, abriendo un nuevo estándar para comprar y vender ropa.
